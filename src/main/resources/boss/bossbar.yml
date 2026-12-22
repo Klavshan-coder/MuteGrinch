@@ -1,0 +1,24 @@
+enabled: true
+show-to: NEARBY      # PARTICIPANTS — участникам, NEARBY — ещё и игрокам рядом, ALL — всем
+radius: 60           # для NEARBY
+overlay: NOTCHED_10  # PROGRESS — сплошная, NOTCHED_6/10/12/20 — с делениями
+progress: HEALTH     # HEALTH — здоровье, TIME — оставшееся время
+flags: []            # DARKEN_SCREEN / CREATE_WORLD_FOG / PLAY_BOSS_MUSIC
+
+colors:         # PINK / BLUE / RED / GREEN / YELLOW / PURPLE / WHITE
+  default: RED
+  enrage: RED
+  heal: RED     # Гринч лечится
+  defeated: RED
+  phases:       # id фаз из boss.yml
+    first: RED
+    second: RED
+    third: RED
+    fourth: RED
+    rage: RED
+
+titles:  # %health% %max_health% %percent% %phase_name% %alive% %players% %time%
+  fight: "&#FF5555ГРИНЧ &8| &#FF5555%phase_name% &8| &#FF5555%health% ❤"
+  enrage: "&#FF5555ГРИНЧ &8| &#FF5555ЯРОСТЬ &8| &#FF5555%health% ❤"
+  heal: "&#FF5555ГРИНЧ &8| &#FF5555Лечится &8| &#FF5555%health% ❤"
+  defeated: "&#FF5555ГРИНЧ &8| &#FF5555Повержен"

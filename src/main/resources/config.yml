@@ -1,0 +1,3 @@
+timezone: Europe/Moscow  # часовой пояс расписания битв
+
+storage: SQLITE  # SQLITE или YAML — где хранить вещи игроков на время боя

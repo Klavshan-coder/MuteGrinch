@@ -1,0 +1,60 @@
+min-damage: 20  # меньше урона — без награды
+
+participation:        # всем, кто набрал минимум урона
+  - item: GOLD_INGOT  # предмет по названию
+    amount: 2-4       # количество, можно диапазон
+  - item: DIAMOND
+    chance: 30        # шанс в %, без него 100
+
+places:            # за место в топе урона
+  1:
+    - item:        # свой предмет: material, name, lore, enchantments, glow, unbreakable, custom-model-data
+        material: RED_SHULKER_BOX
+        name: "&#FF5555Сундук Гринча"
+        lore:
+          - "&fНаграда за 1 место"
+        contents:  # вещи внутри шалкера, slot — номер ячейки
+          - material: NETHERITE_INGOT
+            amount: 2
+          - material: DIAMOND
+            amount: 8
+          - material: ENCHANTED_GOLDEN_APPLE
+            slot: 13
+    - item:
+        material: PLAYER_HEAD
+        name: "&#FF5555Голова Гринча"
+        lore:
+          - "&fТрофей за победу"
+  2:
+    - item: DIAMOND
+      amount: 4
+  3:
+    - item: DIAMOND
+      amount: 3
+
+last-hit:                # за последний удар
+  - item: EMERALD_BLOCK  # saved:<id> — предмет из /mg item save
+
+drops:  # выпадают из Гринча
+  - item: GOLD_INGOT
+    amount: 8
+  - item: DIAMOND
+    amount: 3
+
+item-rain:       # падают с неба каждому участнику
+  per-player: 2  # сколько предметов падает каждому
+  items:
+    - item: EMERALD
+      amount: 4
+    - item: GOLD_INGOT
+      amount: 3
+    - item:
+        material: COOKIE
+        name: "&#FF5555Печенье Санты"
+      amount: 8
+
+defeat:            # если Гринч победил или время вышло
+  min-damage: 100  # сколько урона нужно для утешительного приза
+  rewards:         # command: "give %player% diamond 1" — команда от консоли
+    - item: IRON_INGOT
+      amount: 3-5

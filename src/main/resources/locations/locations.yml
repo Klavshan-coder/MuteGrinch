@@ -1,0 +1,7 @@
+arenas:
+  grinch-fight:
+    spawn:      # /mg setspawn arena — сюда телепортирует игроков
+      world: ""
+    boss:       # /mg setspawn boss — здесь появляется Гринч
+      world: ""
+    radius: 40  # дальше этого радиуса Гринч возвращается на точку

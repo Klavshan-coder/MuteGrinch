@@ -1,0 +1,32 @@
+enabled: true
+show-to: PARTICIPANTS  # PARTICIPANTS — участникам, NEARBY — ещё и игрокам рядом
+radius: 60             # для NEARBY
+update-ticks: 10       # обновление, 20 = раз в секунду
+
+title: "&#FF5555⚔ ГРИНЧ &#FF5555⚔"
+
+lines:       # до 15 строк вместе с топом, пустые строки должны отличаться: "&f", "&f ", "&r"
+  - "&f"
+  - "&#FF5555БОСС"
+  - "&#FF5555╔ &fЗдоровье &#FF5555%health% ❤ (%percent%%)"
+  - "&#FF5555╠ &fФаза &#FF5555%phase_name%"
+  - "&#FF5555╚ &fСтатус %state%"
+  - "&f "
+  - "&#FF5555ОТРЯД"
+  - "&#FF5555╔ &fЖивых &#FF5555%alive%/%players%"
+  - "&#FF5555╚ &fВремя &#FF5555%time%"
+  - "&r"
+  - "&#FF5555ТОП УРОНА"
+  - "%top%"  # сюда встают строки top-line
+  - "&r "
+
+top-size: 2  # сколько мест показать
+top-line: "&#FF5555%place%. &f%player% &8— &#FF5555%damage%"
+top-empty: "&cпока никого"
+
+states:  # что подставляется в %state%
+  intro: "&#FF5555появляется"
+  fight: "&#FF5555бой"
+  heal: "&#FF5555лечится"
+  enrage: "&#FF5555ЯРОСТЬ"
+  end: "&#FF5555повержен"

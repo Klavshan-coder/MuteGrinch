@@ -1,0 +1,58 @@
+announce:  # %prefix% — префикс из messages.yml, "" — не отправлять сообщение
+  skipped: "%prefix%&fГринч не пришёл &8— &fонлайн меньше &#FF5555%min%"
+
+event:
+  registration-open: "%prefix%&fНабор на битву с Гринчем, осталось &#FF5555%seconds% сек. &#FF5555(%players%/%max%)"
+  countdown: "%prefix%&fБитва с Гринчем начнётся через &#FF5555%seconds% сек."  # отсчёт в чате
+  join-button: "&#FF5555[ВСТУПИТЬ]"  # кнопка в конце сообщения о наборе
+  join-hover: "&fНажмите, чтобы вступить в битву"
+  joined: "%prefix%&fВы вступили в битву &#FF5555(%players%/%max%)"
+  left: "%prefix%&fВы покинули битву"
+  already-joined: "%prefix%&fВы уже записаны"
+  registration-closed: "%prefix%&fНабор закрыт"
+  full: "%prefix%&fОтряд уже набран"
+  no-permission: "%prefix%&fВы не можете участвовать"
+  not-enough-players: "%prefix%&fБитва отменена &8— &fнужно минимум &#FF5555%min% &fигроков"
+  player-died: "%prefix%&#FF5555%player% &fвыбыл, живых осталось &#FF5555%alive%"
+  player-left: "%prefix%&#FF5555%player% &fпокинул битву, живых осталось &#FF5555%alive%"
+  player-lost-life: ""
+  life-lost: "%prefix%&fВы потеряли жизнь, осталось &#FF5555%lives%"
+  stopped: "%prefix%&fБитва остановлена"
+
+intro:
+  appear: ""
+
+boss:
+  spawn-broadcast: ""
+  enrage: ""
+  invulnerable: "&fГринч &#FF5555неуязвим"  # при ударе во время неуязвимости
+
+  victory:          # сообщение в чат после победы, %top% — строки top-line
+    - ""
+    - "&#FF5555ГРИНЧ ПОВЕРЖЕН"
+    - ""
+    - "&#FF5555╔ &fВремя боя &8— &#FF5555%time%"
+    - "&#FF5555╚ &fПоследний удар &8— &#FF5555%killer%"
+    - ""
+    - "&#FF5555ТОП УРОНА"
+    - "%top%"
+    - ""
+  top-line: "&#FF5555%place%. &f%player% &8— &#FF5555%damage% ❤ (%share%%)"
+  gift-rain: ""
+  defeat: "%prefix%&fГринч победил, у него осталось &#FF5555%health% ❤"
+  timeout: "%prefix%&fГринч сбежал, время вышло, осталось &#FF5555%health% ❤"
+
+rewards:
+  your-damage: "%prefix%&fВаш урон &#FF5555%damage% ❤&f, место &#FF5555%place%"
+  not-enough: "%prefix%&fВаш урон &#FF5555%damage% ❤&f, для награды нужно &#FF5555%min% ❤"
+
+actionbar: "&fУрон &#FF5555%damage% (%share%%)   &fМесто &#FF5555%place%   &fЖизни &#FF5555%lives%"  # над хотбаром во время боя
+
+command:
+  info-idle: "%prefix%&fСледующая битва &#FF5555%next%"
+  info-registration: "%prefix%&fИдёт набор, осталось &#FF5555%seconds% сек.&f, записано &#FF5555%players%"
+  info-fight: "%prefix%&fГринч &#FF5555%health%/%max_health% ❤&f, фаза &#FF5555%phase_name%&f, живых &#FF5555%alive%&f, осталось &#FF5555%time%"
+  skipped: "%prefix%&fНабор пропущен, битва начинается"
+  not-registration: "%prefix%&fСейчас нет набора"
+  cast-ok: "%prefix%&fГринч применил &#FF5555%ability%"
+  cast-fail: "%prefix%&fСпособность &#FF5555%ability% &fнедоступна"

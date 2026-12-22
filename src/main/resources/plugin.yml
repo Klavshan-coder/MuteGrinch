@@ -1,0 +1,48 @@
+name: MuteGrinch
+version: '${project.version}'
+main: mutestudio.mutestudio.MuteGrinch
+api-version: '1.21'
+author: klavshan
+website: https://t.me/mutestudio
+description: Битва с боссом Гринчем.
+softdepend: [PlaceholderAPI]
+
+commands:
+  mutegrinch:
+    description: Управление MuteGrinch
+    usage: /<command> help
+    aliases: [mg, mny]
+
+permissions:
+  mutegrinch.admin:
+    description: Все права MuteGrinch
+    default: op
+    children:
+      mutegrinch.command.start: true
+      mutegrinch.command.cast: true
+      mutegrinch.command.setspawn: true
+      mutegrinch.command.reload: true
+      mutegrinch.command.item: true
+      mutegrinch.command.join: true
+      mutegrinch.bypass.commands: true
+  mutegrinch.command.join:
+    description: /mg join, /mg leave
+    default: true
+  mutegrinch.command.start:
+    description: /mg start, now, skip, stop
+    default: op
+  mutegrinch.command.cast:
+    description: /mg cast <способность>
+    default: op
+  mutegrinch.command.setspawn:
+    description: /mg setspawn, /mg locations
+    default: op
+  mutegrinch.command.item:
+    description: /mg item save|give|list|remove
+    default: op
+  mutegrinch.command.reload:
+    description: /mg reload
+    default: op
+  mutegrinch.bypass.commands:
+    description: Команды во время боя на арене
+    default: op

@@ -1,0 +1,216 @@
+abilities:                # способность можно скопировать под новым id и поменять ей type
+  snowball_barrage:
+    type: BARRAGE         # обстрел снежками
+    weight: 12            # шанс выбора среди способностей фазы
+    cooldown-seconds: 10  # перезарядка
+    waves: 3
+    wave-delay-ticks: 8
+    per-target: 2
+    speed: 1.6
+    spread: 0.08
+    range: 40
+    damage: 2             # урон по игроку
+    slowness-ticks: 30
+    freeze-ticks: 20      # заморозка, 20 тиков = 1 сек
+    throw-sounds:
+      - "entity.snow_golem.shoot:1:0.8"
+    hit-particles:
+      - "snowflake:12:0.3:0.02"
+
+  leap:
+    type: LEAP  # прыжок на самого дальнего игрока
+    weight: 8
+    cooldown-seconds: 14
+    min-distance: 7
+    height: 1.1
+    radius: 4.5
+    damage: 7
+    knockback: 1.0
+    ring-color: "#FF5555"
+    cast-sounds:
+      - "entity.ravager.roar:1:1.2"
+    land-sounds:
+      - "entity.generic.explode:1:1.2"
+    land-particles:
+      - "cloud:30:1.5:0.05"
+      - "snowflake:40:1.5:0.1"
+
+  summon_elves:
+    type: SUMMON           # призыв приспешников
+    weight: 7
+    cooldown-seconds: 25
+    count: "2-3"
+    count-per-player: 0.5  # + приспешников за игрока
+    max-alive: 12
+    radius: 6
+    cast-sounds:
+      - "entity.evoker.prepare_summon:1:1"
+    spawn-particles:
+      - "large_smoke:20:0.4:0.02"
+    mobs:
+      - type: ZOMBIE
+        health: 24
+        damage: 4
+        name: "&#FF5555Эльф Гринча"
+        equipment:
+          helmet:
+            material: LEATHER_HELMET
+            color: "#FF5555"
+      - type: STRAY
+        health: 20
+        damage: 3
+        name: "&#FF5555Ледяной стрелок"
+        equipment:
+          main-hand:
+            material: BOW
+      - type: SILVERFISH
+        health: 8
+        damage: 2
+        name: "&fСнежинка"
+
+  blizzard:
+    type: BLIZZARD  # буря вокруг Гринча
+    weight: 6
+    cooldown-seconds: 25
+    duration-ticks: 120
+    radius: 12
+    slowness-level: 2
+    damage-per-second: 1.0
+    freeze-ticks: 15
+    particle-count: 150
+    cast-sounds:
+      - "entity.player.hurt_freeze:1:0.6"
+      - "weather.rain:1:0.5"
+
+  icicle_rain:
+    type: ICICLE_RAIN  # глыбы льда падают в отмеченные круги
+    weight: 9
+    cooldown-seconds: 16
+    count: 5
+    count-per-player: 1.5
+    spread: 5
+    stagger-ticks: 3
+    height: 14
+    fall-ticks: 30
+    radius: 2
+    damage: 7
+    slowness-ticks: 40
+    freeze-ticks: 40
+    block: PACKED_ICE
+    ring-color: "#FFFFFF"
+    impact-sounds:
+      - "block.glass.break:1:0.6"
+
+  gift_bomb:
+    type: GIFT_BOMB  # подарки-бомбы
+    weight: 8
+    cooldown-seconds: 18
+    count: 4
+    count-per-player: 1
+    scatter: 2.5
+    fuse-ticks: 50
+    radius: 3.5
+    damage: 9
+    knockback: 1.0
+    ring-color: "#FF5555"
+    item:
+      material: RED_SHULKER_BOX
+    tick-sounds:
+      - "block.note_block.hat:0.6:1.6"
+    explode-sounds:
+      - "entity.generic.explode:1:1"
+    explode-particles:
+      - "firework:40:0.4:0.15"
+
+  vortex:
+    type: PULL  # стягивает игроков к себе
+    weight: 7
+    cooldown-seconds: 20
+    radius: 16
+    warmup-ticks: 30
+    strength: 1.8
+    damage: 3
+    slowness-ticks: 50
+    pull-sounds:
+      - "entity.breeze.wind_burst:1:0.6"
+
+  teleport:
+    type: TELEPORT       # исчезает и появляется за спиной игрока
+    weight: 6
+    cooldown-seconds: 15
+    target: TOP_DAMAGER  # RANDOM / FARTHEST / TOP_DAMAGER
+    delay-ticks: 15
+    behind-distance: 2
+    damage: 7
+    blindness-ticks: 30
+    vanish-particles:
+      - "large_smoke:40:0.4:0.05"
+    appear-particles:
+      - "portal:60:0.5:0.5"
+    appear-sounds:
+      - "entity.enderman.teleport:1:0.7"
+
+  charge:
+    type: CHARGE  # рывок по линии
+    weight: 7
+    cooldown-seconds: 14
+    warmup-ticks: 20
+    speed: 1.2
+    duration-ticks: 18
+    width: 1.8
+    damage: 10
+    knockback: 1.5
+    line-color: "#FF5555"
+    cast-sounds:
+      - "entity.ravager.roar:1:0.8"
+    dash-sounds:
+      - "entity.ravager.attack:1:0.8"
+
+  shockwave:
+    type: SHOCKWAVE  # расходящаяся волна, нужно перепрыгнуть
+    weight: 6
+    cooldown-seconds: 18
+    waves: 2
+    wave-delay-ticks: 25
+    speed: 0.45
+    max-radius: 18
+    thickness: 0.8
+    damage: 7
+    knockback: 1.0
+    ring-color: "#FFFFFF"
+    wave-sounds:
+      - "entity.warden.sonic_boom:0.6:1.4"
+
+  slam:
+    type: SLAM  # удар по земле вокруг себя
+    weight: 8
+    cooldown-seconds: 12
+    radius: 6
+    damage: 11
+    knockback: 1.4
+    warmup-ticks: 25
+    jump: true
+    ring-color: "#FF5555"
+    cast-sounds:
+      - "entity.ravager.roar:1:1"
+    impact-sounds:
+      - "entity.generic.explode:1:0.8"
+    impact-particles:
+      - "cloud:40:2:0.1"
+
+  stolen_feast:
+    type: HEAL                   # лечится, пока его не собьют уроном
+    weight: 5
+    cooldown-seconds: 40
+    max-boss-health-percent: 45  # только при здоровье ниже 45%
+    duration-ticks: 100
+    percent-per-second: 2.0
+    interrupt-damage-percent: 4  # сколько % здоровья снести, чтобы прервать
+    stun-ticks-on-interrupt: 50
+    channel-particles:
+      - "heart:3:0.5:0"
+      - "happy_villager:6:0.6:0"
+    channel-sounds:
+      - "entity.generic.eat:1:0.8"
+    interrupt-sounds:
+      - "entity.item.break:1:0.6"
